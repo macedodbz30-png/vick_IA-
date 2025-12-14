@@ -103,7 +103,7 @@ with st.sidebar:
     st.markdown("""
         - Versão: 1.0.0
         - Modelo: GPT-4
-        - Desenvolvido com ❤️ [Macedo] 
+        - Desenvolvido por [Macedo] 
     """)
 
 # Atualizar variáveis de sessão
@@ -221,4 +221,5 @@ if mensagem_usuario:
 if st.session_state['lista_mensagens']:
     if st.button("linpar"):
         st.session_state['lista_mensagens'] = []
+
         st.rerun()
